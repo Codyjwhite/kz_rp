@@ -6,3 +6,11 @@ export interface ChatMessage {
     role: MessageRole;
     content: string;
 }
+
+export type ChatSession = {
+  id: string;
+  botId: string;
+  title: string;
+  personaId?: string | null;
+  updatedAt: string;
+};

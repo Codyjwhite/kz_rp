@@ -1,10 +1,14 @@
-import ChatWindow from "../componets/chat/ChatWindow"
+import MainLayout from "../componets/layout/MainLayout";;
+import ChatWindow from "../componets/chat/ChatWindow";
+import LeftPanel from "../componets/bots/LeftPanel";
+import RightPanel from "../context/RightPanel";
 
 export default function ChatPage() {
   return (
-    <div style={{ padding: "20px" }}>
-      <h1>AI RP Chat</h1>
-      <ChatWindow />
-    </div>
+    <MainLayout
+      left={<LeftPanel />}
+      center={<ChatWindow />}
+      right={<RightPanel />}
+    />
   );
 }
