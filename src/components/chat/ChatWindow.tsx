@@ -9,7 +9,7 @@ export default function ChatWindow(){
 
     const handleSend = (text: string) => {
         const newMessage: ChatMessage = {
-            id: Date.now.toString(),
+            id: Date.now().toString(),
             role: "user",
             content: text,
         };

@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
+
 type Props = {
-    left: React.ReactNode;
-    center: React.ReactNode;
-    right: React.ReactNode
+    left: ReactNode;
+    center: ReactNode;
+    right: ReactNode;
 };
 
 export default function MainLayout({ left, center, right }: Props) {
